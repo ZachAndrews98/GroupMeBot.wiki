@@ -1,4 +1,8 @@
 # Startup
 
-* [Start Commands](https://github.com/ZachAndrews98/GroupMeBot/wiki/StartCommands)
-* [Config File](https://github.com/ZachAndrews98/GroupMeBot/wiki/Config)
+* [Start Commands](#start-commands)
+* [Config File](#config-file)
+
+## Start Commands
+
+## config-file
