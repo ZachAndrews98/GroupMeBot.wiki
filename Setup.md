@@ -1,7 +1,7 @@
 # Setup
 
-* [Required API Keys](##API-Keys)
-* [Packages Installation](##Package-Installation)
+* [Required API Keys](##api-keys)
+* [Packages Installation](##package-installation)
 
 
 ## API Keys
