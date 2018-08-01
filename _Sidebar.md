@@ -9,7 +9,7 @@
   * [list](https://github.com/ZachAndrews98/GroupMeBot/wiki/list)
   * [create](https://github.com/ZachAndrews98/GroupMeBot/wiki/create)
   * [delete]((https://github.com/ZachAndrews98/GroupMeBot/wiki/delete)
-  * [time]((https://github.com/ZachAndrews98/GroupMeBot/wiki/time)
+  * [time](https://github.com/ZachAndrews98/GroupMeBot/wiki/time)
   * weather
   * info
   * help
