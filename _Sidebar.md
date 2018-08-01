@@ -8,7 +8,7 @@
 * [Commands](https://github.com/ZachAndrews98/GroupMeBot/wiki/Commands)
   * [list](https://github.com/ZachAndrews98/GroupMeBot/wiki/list)
   * [create](https://github.com/ZachAndrews98/GroupMeBot/wiki/create)
-  * [delete]((https://github.com/ZachAndrews98/GroupMeBot/wiki/delete)
+  * [delete](https://github.com/ZachAndrews98/GroupMeBot/wiki/delete)
   * [time](https://github.com/ZachAndrews98/GroupMeBot/wiki/time)
   * weather
   * info
