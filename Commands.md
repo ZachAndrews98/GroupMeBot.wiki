@@ -1,12 +1,12 @@
 # Commands
 
-* [list](#list)
-* [create](#create)
-* [delete](#delete)
-* [time](#time)
-* [weather](#weather)
-* [info](#info)
-* [help](#help)
+* [List](#list)
+* [Create](#create)
+* [Delete](#delete)
+* [Time](#time)
+* [Weather](#weather)
+* [Info](#info)
+* [Help](#help)
 
 ## List
 
