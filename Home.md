@@ -2,7 +2,7 @@
 
 ## Pages:
 * Setup
-  * Required API keys
+  * Required API Keys
   * Package Installation
 * Startup
   * Commands
