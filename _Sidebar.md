@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/ZachAndrews98/GroupMeBot/wiki)
 * Setup
   * Required API Keys
   * Package Installation
