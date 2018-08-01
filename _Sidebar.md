@@ -1,11 +1,11 @@
 * [Home](https://github.com/ZachAndrews98/GroupMeBot/wiki)
-* Setup
+* [Setup](https://github.com/ZachAndrews98/GroupMeBot/wiki/Setup)
   * Required API Keys
   * Package Installation
-* Startup
+* [Startup](https://github.com/ZachAndrews98/GroupMeBot/wiki/Startup)
   * Commands
   * Config File
-* Commands
+* [Commands](https://github.com/ZachAndrews98/GroupMeBot/wiki/Commands)
   * list
   * create
   * delete
