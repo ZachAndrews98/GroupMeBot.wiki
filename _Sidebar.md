@@ -1,6 +1,6 @@
 * [Home](https://github.com/ZachAndrews98/GroupMeBot/wiki)
 * [Setup](https://github.com/ZachAndrews98/GroupMeBot/wiki/Setup)
-  * [Required API Keys](https://github.com/ZachAndrews98/GroupMeBot/wiki/APIKeys)
+  * [Required API Keys](https://github.com/ZachAndrews98/GroupMeBot/wiki/Setup##required-api-keys)
   * [Packages Installation](https://github.com/ZachAndrews98/GroupMeBot/wiki/Packages)
 * [Startup](https://github.com/ZachAndrews98/GroupMeBot/wiki/Startup)
   * [Start Commands](https://github.com/ZachAndrews98/GroupMeBot/wiki/StartCommands)
