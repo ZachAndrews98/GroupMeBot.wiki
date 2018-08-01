@@ -1,15 +1,15 @@
 * [Home](https://github.com/ZachAndrews98/GroupMeBot/wiki)
 * [Setup](https://github.com/ZachAndrews98/GroupMeBot/wiki/Setup)
-  * Required API Keys
-  * Package Installation
+  * [Required API Keys](https://github.com/ZachAndrews98/GroupMeBot/wiki/APIKeys)
+  * [Packages Installation](https://github.com/ZachAndrews98/GroupMeBot/wiki/Packages)
 * [Startup](https://github.com/ZachAndrews98/GroupMeBot/wiki/Startup)
-  * Commands
-  * Config File
+  * [Start Commands](https://github.com/ZachAndrews98/GroupMeBot/wiki/StartCommands)
+  * [Config File](https://github.com/ZachAndrews98/GroupMeBot/wiki/Config)
 * [Commands](https://github.com/ZachAndrews98/GroupMeBot/wiki/Commands)
-  * list
-  * create
-  * delete
-  * time
+  * [list](https://github.com/ZachAndrews98/GroupMeBot/wiki/list)
+  * [create](https://github.com/ZachAndrews98/GroupMeBot/wiki/create)
+  * [delete]((https://github.com/ZachAndrews98/GroupMeBot/wiki/delete)
+  * [time]((https://github.com/ZachAndrews98/GroupMeBot/wiki/time)
   * weather
   * info
   * help
