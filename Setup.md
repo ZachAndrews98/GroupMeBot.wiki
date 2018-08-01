@@ -1,7 +1,7 @@
 # Setup
 
-* [Required API Keys](https://github.com/ZachAndrews98/GroupMeBot/wiki/Setup#api-keys)
-* [Package Installation](https://github.com/ZachAndrews98/GroupMeBot/wiki/Setup#package-installation)
+* [Required API Keys](#api-keys)
+* [Package Installation](#package-installation)
 
 
 ## API Keys
