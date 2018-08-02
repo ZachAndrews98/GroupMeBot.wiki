@@ -13,7 +13,7 @@ python3 Main.py
 
 This will start running the bot. If this is the first time running the bot a configuration file will be automatically created and loaded up. This is where you need to enter the information discussed below.
 
-## config-file
+## Config File
 
 The config file is automatically created and has fields for:
 * GroupMe API Key
